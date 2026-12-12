@@ -1,12 +1,12 @@
 # TaskGraph: a ruler for measuring and improving robot agents
 
-**ZIWU AI · Technical report · 2026-12-12 snapshot**
+**[Read the interactive report](https://ziwu-ai.github.io/taskgraph-report/en/)** · **[在线阅读中文版](https://ziwu-ai.github.io/taskgraph-report/)** · [Section 2.3](https://ziwu-ai.github.io/taskgraph-report/en/#s2-3)
+
+ZIWU AI · Technical report · 2026-12-12 snapshot
 
 TaskGraph uses robot episode records to trace failures to the agent's decisions, the robot's execution, or interactions between the two. The report shows how those findings guide changes to the robot harness in simulation and on real hardware.
 
-[English report](https://ziwu.tech/blog/taskgraph/en/) · [Section 2.3, Coupling between the two sides](https://ziwu.tech/blog/taskgraph/en/#s2-3) · [中文报告](https://ziwu.tech/blog/taskgraph/)
-
-The online report requires a password. To read offline, [download the ZIP](https://github.com/ZIWU-AI/taskgraph-report/archive/refs/heads/main.zip), extract it, and open `en/index.html` in a browser. Keep the `assets` directory in place for the figures, fonts and eight videos.
+To read offline, [download the ZIP](https://github.com/ZIWU-AI/taskgraph-report/archive/refs/heads/main.zip), extract it, and open `en/index.html` in a browser. Keep the `assets` directory in place for the figures, fonts and eight videos.
 
 ## 中文版
 
